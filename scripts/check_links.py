@@ -18,12 +18,18 @@ import urllib.request
 UA = "documentation-link-check/1.0"
 TIMEOUT = 20
 TRAILING = ").,;\u3001\uff1b\uff09"
+# U+FF08 / U+0028: a lookup-date stamp such as '<url>（查阅 2026-12-02）' sits
+# directly after the URL, so the token is cut at the opening bracket first.
+OPENERS = ("\uff08", "(")
 
 
 def extract(text):
     seen = []
     for token in text.split():
-        candidate = token.strip(TRAILING + "|")
+        candidate = token
+        for opener in OPENERS:
+            candidate = candidate.split(opener)[0]
+        candidate = candidate.strip(TRAILING + "|")
         if not candidate.startswith("http"):
             continue
         if candidate not in seen:

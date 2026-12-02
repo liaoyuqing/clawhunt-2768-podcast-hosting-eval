@@ -77,6 +77,22 @@ def parse_table(block):
     return rows
 
 
+# A source URL stops at whitespace, the Chinese list separators, a table pipe,
+# or an opening bracket (which starts that URL's own lookup stamp).
+URL_RE = re.compile(r"https?://[^\s\u3001\uff1b|\uff08\uff09]+")
+# The stamp binding one lookup date to the URL it directly follows.
+STAMP_RE = re.compile(r"^\uff08\u67e5\u9605 (\d{4}-\d{2}-\d{2})\uff09")
+
+
+def bound_urls(cell):
+    """Pairs of (url, owns_own_lookup_date) for every URL in one table cell."""
+    pairs = []
+    for m in URL_RE.finditer(cell):
+        tail = cell[m.end():m.end() + 24]
+        pairs.append((m.group(0), bool(STAMP_RE.match(tail))))
+    return pairs
+
+
 def check_ac1(text):
     rows = parse_table(section(text, "\u4e8c\u3001"))
     dims = max(len(rows) - 1, 0) if len(rows) >= 2 else 0
@@ -109,10 +125,13 @@ def check_ac2(text):
     detail = []
     ok = 0
     for r in data:
-        has_link = any("http" in c for c in r)
+        urls = [u for c in r for u in bound_urls(c)]
+        bound = [u for u, own in urls if own]
         has_date = any(re.search(r"\d{4}-\d{2}-\d{2}", c) for c in r)
-        ok += 1 if (has_link and has_date) else 0
-        detail.append({"id": r[0], "link": has_link, "date": has_date})
+        good = bool(urls) and has_date and len(bound) == len(urls)
+        ok += 1 if good else 0
+        detail.append({"id": r[0], "urls": len(urls),
+                        "urls_with_own_date": len(bound), "date": has_date})
     error = None
     if not data:
         error = "qualification table not found"
@@ -126,7 +145,9 @@ def check_ac2(text):
         "passed": error is None,
         "error": error,
         "evidence": "docs/checks/ac2-sources.log",
-        "raw": {"rows": detail, "link_total": len(re.findall(r"https?://", text))},
+        "raw": {"rows": detail, "link_total": len(re.findall(r"https?://", text)),
+                "urls_total": sum(d["urls"] for d in detail),
+                "urls_with_own_date": sum(d["urls_with_own_date"] for d in detail)},
     }
 
 

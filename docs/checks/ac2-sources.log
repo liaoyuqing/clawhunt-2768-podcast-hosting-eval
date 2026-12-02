@@ -2,29 +2,36 @@
   "rows": [
     {
       "id": "R1",
-      "link": true,
+      "urls": 2,
+      "urls_with_own_date": 2,
       "date": true
     },
     {
       "id": "R2",
-      "link": true,
+      "urls": 2,
+      "urls_with_own_date": 2,
       "date": true
     },
     {
       "id": "R3",
-      "link": true,
+      "urls": 2,
+      "urls_with_own_date": 2,
       "date": true
     },
     {
       "id": "R4",
-      "link": true,
+      "urls": 1,
+      "urls_with_own_date": 1,
       "date": true
     },
     {
       "id": "R5",
-      "link": true,
+      "urls": 1,
+      "urls_with_own_date": 1,
       "date": true
     }
   ],
-  "link_total": 13
+  "link_total": 13,
+  "urls_total": 8,
+  "urls_with_own_date": 8
 }

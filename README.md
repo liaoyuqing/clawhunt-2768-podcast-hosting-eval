@@ -47,10 +47,12 @@ python scripts/validate_doc.py
 RESULT: PASS
 ```
 
+资质表里每条来源链接后面紧跟自己的查阅日期，形如 `https://…（查阅 2026-12-02）`；「查阅日期」列再按来源逐条列出（如 `微信开放文档 2026-12-02；gov.cn 2026-12-02`）。AC2 的校验不是「这一行有链接也有日期」就算过，而是按 URL 逐个核对「每条链接都带自己的查阅日期」，行内链接数与带日期链接数必须相等。
+
 脚本同时写出：
 
 - `docs/checks/ac1-dimensions.log`（对比表表头与维度计数）
-- `docs/checks/ac2-sources.log`（每条资质的链接/日期布尔值与链接总数）
+- `docs/checks/ac2-sources.log`（每条资质的链接数、其中各自带查阅日期的链接数、链接总数）
 - `docs/checks/ac3-config.log`（配置项出现次数与两个取值是否出现）
 - `docs/checks/ac4-fictional.log`（各类敏感模式的命中情况）
 - `docs/checks/ac-states.log`（5 列定长：AC编号|状态项|期望值|实测值|证据文件）

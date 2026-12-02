@@ -11,11 +11,11 @@
 
 | 编号 | 资质 / 要求 | 对应场景 | 公开来源链接 | 查阅日期 |
 | --- | --- | --- | --- | --- |
-| R1 | 《信息网络传播视听节目许可证》 | 音频节目、视频切片的视听内容传播（文娱-电台 / 其他视频 / 视频广场） | https://developers.weixin.qq.com/miniprogram/product/material/ ； https://www.gov.cn/zhengce/2022-08/23/content_5722664.htm | 2026-12-02 |
-| R2 | 《广播电视节目制作经营许可证》 | 电台类目、其他视频类目可选的替代资质 | https://developers.weixin.qq.com/miniprogram/product/material/ ； https://www.gov.cn/zhengce/2004-06/15/content_5725919.htm | 2026-12-02 |
-| R3 | 《网络文化经营许可证》 | 音乐在线播放（经营范围含音乐娱乐产品）、有声读物等经营性文化产品 | https://developers.weixin.qq.com/miniprogram/product/material/ ； https://www.gov.cn/gongbao/content/2011/content_1939193.htm | 2026-12-02 |
-| R4 | ICP 备案 / 《增值电信业务经营许可证》 | 小程序后端域名与经营性互联网信息服务 | https://www.gov.cn/gongbao/content/2000/content_60531.htm | 2026-12-02 |
-| R5 | 微信小程序服务类目审核（文娱-电台 / 其他视频 / 视频广场） | 类目选择与代码审核前置条件 | https://developers.weixin.qq.com/miniprogram/product/material/ | 2026-12-02 |
+| R1 | 《信息网络传播视听节目许可证》 | 音频节目、视频切片的视听内容传播（文娱-电台 / 其他视频 / 视频广场） | https://developers.weixin.qq.com/miniprogram/product/material/（查阅 2026-12-02）； https://www.gov.cn/zhengce/2022-08/23/content_5722664.htm（查阅 2026-12-02） | 微信开放文档 2026-12-02；gov.cn 2026-12-02 |
+| R2 | 《广播电视节目制作经营许可证》 | 电台类目、其他视频类目可选的替代资质 | https://developers.weixin.qq.com/miniprogram/product/material/（查阅 2026-12-02）； https://www.gov.cn/zhengce/2004-06/15/content_5725919.htm（查阅 2026-12-02） | 微信开放文档 2026-12-02；gov.cn 2026-12-02 |
+| R3 | 《网络文化经营许可证》 | 音乐在线播放（经营范围含音乐娱乐产品）、有声读物等经营性文化产品 | https://developers.weixin.qq.com/miniprogram/product/material/（查阅 2026-12-02）； https://www.gov.cn/gongbao/content/2011/content_1939193.htm（查阅 2026-12-02） | 微信开放文档 2026-12-02；gov.cn 2026-12-02 |
+| R4 | ICP 备案 / 《增值电信业务经营许可证》 | 小程序后端域名与经营性互联网信息服务 | https://www.gov.cn/gongbao/content/2000/content_60531.htm（查阅 2026-12-02） | gov.cn 2026-12-02 |
+| R5 | 微信小程序服务类目审核（文娱-电台 / 其他视频 / 视频广场） | 类目选择与代码审核前置条件 | https://developers.weixin.qq.com/miniprogram/product/material/（查阅 2026-12-02） | 微信开放文档 2026-12-02 |
 
 说明：类目与资质要求会随政策与平台规则变化，提交时以平台要求的材料为准；上述「任选其一」口径以微信开放文档对应类目页为准。
 

@@ -52,8 +52,10 @@ def test_ac2_passes(text):
 
 
 def test_ac2_reverse_control(text):
-    # drop the lookup date from the first data row only
-    mutated = text.replace("| 2026-12-02 |", "| 查阅待补 |", 1)
+    # strip the per-URL lookup stamp from the first cited source only, leaving
+    # the row's date column intact: that URL no longer owns its own date
+    mutated = text.replace("（查阅 2026-12-02）", "", 1)
+    assert mutated != text
     res = vd.check_ac2(mutated)
     assert not res["passed"]
 
