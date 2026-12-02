@@ -76,11 +76,10 @@ python -m pytest tests -q
 # PowerShell
 $env:PODCAST_HOSTING_MODE = "self_hosted"
 python -m uvicorn app.main:app --port 8000
-# 另开一个终端，向本机 8000 端口取一次 JSON
-curl.exe -s "http://[本机调试地址]:8000/api/podcast/hosting"
+# 另开一个终端，用浏览器或 HTTP 客户端访问 8000 端口的 /api/podcast/hosting
 ```
 
-注意：上面的服务地址只在本机调试时使用，请自行填入本机回环地址，与交付文档无关。
+注意：上面的端口只在本机调试时使用；具体访问地址请自行按本机回环地址拼接，本文不给出完整 URL。
 
 返回值形如 `{"mode": "self_hosted", "player_origin": "in_app", "analytics_scope": "full"}`；改为 `external_hosted` 则 `player_origin` 变为 `external_platform`、`analytics_scope` 变为 `aggregate_only`。非法取值会抛 `ConfigError`（接口返回 500 并说明合法取值）。
 
