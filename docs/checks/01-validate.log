@@ -2,7 +2,7 @@
 [PASS] AC2 资质要求附公开来源链接与查阅日期 :: expected=5/5 actual=5/5
 [PASS] AC3 切换条件与步骤使用配置项及两个取值 :: expected=podcast_hosting_mode x3 actual=podcast_hosting_mode x3
 [PASS] AC4 全文无客户名称或真实主体信息 :: expected=0 actual=0
-wrote E:\AI接单\Clawhunt\delivery\work\2768\repo\docs\checks\ac-states.log
+wrote docs/checks/ac-states.log
 RESULT: PASS
 
 EXIT=0

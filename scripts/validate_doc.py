@@ -210,7 +210,7 @@ def main(argv=None):
             ok = False
 
     states = write_logs(checks, args.log_dir, args.repo_root)
-    print("wrote %s" % states)
+    print("wrote %s" % os.path.relpath(states, args.repo_root).replace(os.sep, "/"))
     print("RESULT: %s" % ("PASS" if ok else "FAIL"))
     return 0 if ok else 1
 

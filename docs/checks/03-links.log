@@ -4,6 +4,6 @@
 [OK] https://www.gov.cn/gongbao/content/2011/content_1939193.htm -> 200
 [OK] https://www.gov.cn/gongbao/content/2000/content_60531.htm -> 200
 checked=5 reachable=5
-wrote E:\AI接单\Clawhunt\delivery\work\2768\repo\docs\checks\links.log
+wrote docs/checks/links.log
 
 EXIT=0

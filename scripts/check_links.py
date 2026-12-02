@@ -71,7 +71,7 @@ def main(argv=None):
             fh.write("%s|%s|%s|%s\n" % ("OK" if good else "BAD", status, url, err))
 
     print("checked=%d reachable=%d" % (len(urls), ok))
-    print("wrote %s" % args.log)
+    print("wrote %s" % os.path.relpath(args.log, here).replace(os.sep, "/"))
     return 0 if urls and ok == len(urls) else 1
 
 
