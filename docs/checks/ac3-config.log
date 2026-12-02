@@ -1,0 +1,8 @@
+{
+  "key": "podcast_hosting_mode",
+  "occurrences": 3,
+  "values_present": {
+    "self_hosted": true,
+    "external_hosted": true
+  }
+}

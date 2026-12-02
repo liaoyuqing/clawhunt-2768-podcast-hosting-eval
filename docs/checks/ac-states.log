@@ -1,0 +1,4 @@
+AC1|对比表维度数（A/B/C 三方案）|7|7|docs/checks/ac1-dimensions.log
+AC2|资质要求附公开来源链接与查阅日期|5/5|5/5|docs/checks/ac2-sources.log
+AC3|切换条件与步骤使用配置项及两个取值|podcast_hosting_mode x3|podcast_hosting_mode x3|docs/checks/ac3-config.log
+AC4|全文无客户名称或真实主体信息|0|0|docs/checks/ac4-fictional.log
